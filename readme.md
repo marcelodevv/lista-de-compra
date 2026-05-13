@@ -100,7 +100,7 @@ Durante o desenvolvimento desse projeto, consegui reforçar conhecimentos import
 Você pode acessar o projeto online através do link:
 
 ```bash
-https://
+https://marcelodevv.github.io/lista-de-compra/
 ```
 
 ---
@@ -115,7 +115,7 @@ Projeto desenvolvido através da plataforma da Rocketseat no desafio:
 
 ## 👨‍💻 Autor
 
-Feito por Marcelo Souza 🚀
+Feito por Marcelo Lourenço 🚀
 
 - GitHub: https://github.com/marcelodevv
 - LinkedIn: https://www.linkedin.com/in/marcelodevv
